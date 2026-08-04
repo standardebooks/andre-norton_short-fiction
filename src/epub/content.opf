@@ -42,7 +42,7 @@
 		<meta property="schema:genre">Science Fiction</meta>
 		<meta property="schema:genre">Shorts</meta>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
-		<dc:abstract>A collection of fantasy and science fiction short fiction by Andre Norton.</dc:abstract>
+		<meta property="schema:abstract">A collection of fantasy and science fiction short fiction by Andre Norton.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/andre-norton"&gt;Andre Norton&lt;/a&gt; was an American author of fantasy and science fiction. She achieved significant commercial and critical success with her stories during her over seventy-year literary career, influencing many authors and winning various awards—as well as having an award named after her.&lt;/p&gt;
 			&lt;p&gt;Most of her short works are still under copyright; this collection contains the few of her short stories that are believed to be in the U.S. public domain.&lt;/p&gt;
