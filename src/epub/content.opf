@@ -31,7 +31,7 @@
 		<dc:title id="title">Short Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Fiction</meta>
 		<dc:subject id="subject-1">Science fiction</dc:subject>
-		<dc:subject id="subject-2">Air pilots -- Fiction</dc:subject>
+		<dc:subject id="subject-2">Air pilots--Fiction</dc:subject>
 		<dc:subject id="subject-3">Short stories</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
